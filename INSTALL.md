@@ -50,7 +50,7 @@ Or open MCP settings and add a server with the URL `https://mcp.memoryrouter.ai/
 
 ## Kiro
 
-Open the Powers panel, choose **Add power from GitHub** and paste `https://github.com/John-Rood/memoryrouter-plugin`. Kiro loads the root `plugin.json`, `mcp.json` and the skill.
+Open the Powers panel, choose **Add Custom Power**, then **Import power from GitHub**, and paste `https://github.com/John-Rood/memoryrouter-plugin`. Kiro loads the root `plugin.json`, `mcp.json` and the skill.
 
 ## OpenCode
 

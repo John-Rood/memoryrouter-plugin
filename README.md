@@ -39,7 +39,7 @@ This repository is one plugin in several formats. Each host reads its own manife
 | Gemini CLI | `gemini extensions install https://github.com/John-Rood/memoryrouter-plugin` |
 | Qwen Code | `qwen extensions install https://github.com/John-Rood/memoryrouter-plugin` |
 | Google Antigravity | `agy plugin install https://github.com/John-Rood/memoryrouter-plugin` |
-| Kiro | Powers panel, **Add power from GitHub**, then this repository URL |
+| Kiro | Powers panel, **Add Custom Power**, **Import power from GitHub**, then this repository URL |
 | OpenCode | Merge [`opencode/opencode.json`](opencode/opencode.json) into your `opencode.json`, then run `opencode mcp auth memoryrouter` |
 | Kilo Code | Merge [`kilo-code/mcp.json`](kilo-code/mcp.json) into your MCP settings |
 | Raycast | Add an HTTP MCP server with the URL `https://mcp.memoryrouter.ai/mcp` |
