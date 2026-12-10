@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "memoryrouter",
+  "version": "1.0.0",
+  "description": "Switch AIs without starting over. MemoryRouter gives ChatGPT, Claude, Muse, Grok Bot and every other AI one memory that belongs to you. Connect the AIs you use and take your story with you.",
+  "author": {
+    "name": "MemoryRouter",
+    "email": "hello@memoryrouter.ai",
+    "url": "https://memoryrouter.ai"
+  },
+  "homepage": "https://memoryrouter.ai",
+  "repository": "https://github.com/John-Rood/memoryrouter-plugin",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "ai-memory",
+    "persistent-memory",
+    "cross-session",
+    "mcp",
+    "oauth",
+    "memoryrouter"
+  ]
+}

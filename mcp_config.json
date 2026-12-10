@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "memoryrouter": {
+      "serverUrl": "https://mcp.memoryrouter.ai/mcp"
+    }
+  }
+}

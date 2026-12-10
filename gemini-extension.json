@@ -1,0 +1,19 @@
+{
+  "name": "memoryrouter",
+  "version": "1.0.0",
+  "description": "One memory for every AI. Switch AIs without starting over. MemoryRouter gives ChatGPT, Claude, Muse, Grok Bot and every other AI one memory that belongs to you. Connect the AIs you use and take your story with you.",
+  "mcpServers": {
+    "memoryrouter": {
+      "url": "https://mcp.memoryrouter.ai/mcp",
+      "type": "http",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "memories:read",
+          "memories:write"
+        ]
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

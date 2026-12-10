@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "memoryrouter": {
+      "type": "remote",
+      "url": "https://mcp.memoryrouter.ai/mcp",
+      "enabled": true,
+      "oauth": {
+        "scope": "memories:read memories:write"
+      }
+    }
+  }
+}

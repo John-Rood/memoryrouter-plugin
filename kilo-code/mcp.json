@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "memoryrouter": {
+      "type": "streamable-http",
+      "url": "https://mcp.memoryrouter.ai/mcp"
+    }
+  }
+}

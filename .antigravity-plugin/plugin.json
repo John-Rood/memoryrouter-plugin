@@ -1,0 +1,29 @@
+{
+  "name": "memoryrouter",
+  "displayName": "MemoryRouter",
+  "description": "Switch AIs without starting over. MemoryRouter gives ChatGPT, Claude, Muse, Grok Bot and every other AI one memory that belongs to you. Connect the AIs you use and take your story with you.",
+  "version": "1.0.0",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "MemoryRouter",
+    "email": "hello@memoryrouter.ai",
+    "url": "https://memoryrouter.ai"
+  },
+  "homepage": "https://memoryrouter.ai/antigravity",
+  "repository": "https://github.com/John-Rood/memoryrouter-plugin",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "ai-memory",
+    "persistent-memory",
+    "cross-session",
+    "mcp",
+    "oauth",
+    "memoryrouter"
+  ],
+  "suggestedPrompts": [
+    "Show me the writing preferences I can take to ChatGPT.",
+    "Save this design decision so I can pick it up in Claude.",
+    "Send the product details to Mary's AI so she can build the brief."
+  ]
+}
