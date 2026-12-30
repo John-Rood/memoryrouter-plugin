@@ -92,7 +92,7 @@ Retention: memories stay in your vault until you delete them. Deleting happens i
 
 ## Pricing
 
-MemoryRouter is $20 a month after a 14-day trial. A card is required to start the trial. Cancel anytime. See https://memoryrouter.ai/pricing.
+MemoryRouter is free to start, no card required: 3,000 requests a month, 1,000 stored items, 5 GB. Paid plans start at $9.99 a month. See https://memoryrouter.ai/pricing.
 
 ## Links
 
