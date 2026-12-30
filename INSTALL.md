@@ -2,7 +2,7 @@
 
 Every host below connects to the same hosted server, `https://mcp.memoryrouter.ai/mcp`, over Streamable HTTP with OAuth. You sign in in your browser and choose a vault. Do not paste a Memory Key into a headers field: the server accepts OAuth access tokens only.
 
-You need a MemoryRouter account. MemoryRouter is $20 a month after a 14-day trial, and a card is required to start the trial.
+You need a MemoryRouter account. MemoryRouter is free to start, no card required: 3,000 requests a month, 1,000 stored items, 5 GB. Paid plans start at $9.99 a month.
 
 ## GitHub Copilot CLI
 
